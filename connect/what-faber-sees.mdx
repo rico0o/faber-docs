@@ -1,0 +1,43 @@
+---
+title: "What Faber can see"
+description: "What passes between your assistant and Faber, and what never does."
+---
+
+Your assistant asks Faber for a kit. Your work stays in ChatGPT or Claude.
+
+<CardGroup cols={2}>
+  <Card title="Faber receives" icon="arrow-down-to-line">
+    - The name of the kit your assistant asks for
+    - The names of the kit's files it reads
+    - The few search words your assistant writes when it searches your library
+    - Which account and connected app is asking
+  </Card>
+  <Card title="Faber never receives" icon="eye-off">
+    - Your messages, or the assistant's answers
+    - Your documents and files
+    - Anything from your ChatGPT or Claude account, or your other connectors
+  </Card>
+</CardGroup>
+
+<Note>
+  Your assistant writes the search words itself, based on your request. They're the only part of the exchange that can reflect what you typed.
+</Note>
+
+## What Faber keeps
+
+- **One line per use:** who, which kit and version, when, and how much text was sent. It holds none of your content, and creators aren't shown who used what.
+- **Your connected apps:** their name, when you connected them and when they were last used.
+- **Sign-in keys:** stored in a form that can't be turned back into the key.
+
+## What a connection can do
+
+A connection opens your library and nothing else. It can't buy anything, see your payments or change your account.
+
+It ends when you disconnect the app or change your password. A kit also stops working when its purchase is refunded or Faber takes the listing down.
+
+## For your security team
+
+- Sign-in uses OAuth. Your Faber password never goes to ChatGPT or Claude.
+- Only text files are sent. Scripts in a kit are neither sent nor run.
+- Only versions that were scanned and reviewed by hand are served.
+- ChatGPT and Claude handle your conversation under their own terms.
