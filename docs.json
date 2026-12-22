@@ -1,73 +1,177 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "version": 2,
-  "name": "Mintlify Starter Kit",
+  "theme": "maple",
+  "name": "Faber",
+  "description": "How to buy, use and sell kits on Faber: expert know-how your AI assistant can use.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#A9501F",
+    "light": "#F5A524",
+    "dark": "#A9501F"
   },
   "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
   "logo": {
     "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "dark": "/logo/dark.svg",
+    "href": "/"
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "banner": {
+    "content": "Faber is in preview: demo listings, and no real payments yet."
+  },
+  "seo": {
+    "metatags": {
+      "robots": "noindex"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Buyers",
+        "icon": "book-open",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "index",
+              "get-started/first-kit",
+              "get-started/whats-in-a-kit"
+            ]
+          },
+          {
+            "group": "Connect your assistant",
+            "icon": "plug",
+            "pages": [
+              "connect/claude",
+              "connect/chatgpt",
+              "connect/what-faber-sees"
+            ]
+          },
+          {
+            "group": "Buy and use",
+            "icon": "shopping-bag",
+            "pages": [
+              "use/prices-and-vat",
+              "use/updates-and-versions",
+              "use/cancel-a-purchase",
+              "use/troubleshooting"
+            ]
+          },
+          {
+            "group": "Trust",
+            "icon": "shield-check",
+            "pages": [
+              "trust/how-kits-are-checked"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Creators",
+        "icon": "pen-line",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "creators/overview",
+              "creators/write-a-kit"
+            ]
+          },
+          {
+            "group": "Publish",
+            "icon": "upload",
+            "pages": [
+              "creators/review"
+            ]
+          },
+          {
+            "group": "Get paid",
+            "icon": "wallet",
+            "pages": [
+              "creators/pricing-and-earnings",
+              "creators/payouts"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "icon": "mail",
+        "label": "Contact",
+        "href": "https://faber-two-murex.vercel.app/legal"
+      },
+      {
+        "icon": "house",
+        "label": "Go to Faber",
+        "href": "https://faber-two-murex.vercel.app"
       }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
+    ]
   },
   "contextual": {
     "options": [
       "copy",
       "view",
       "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "claude"
     ]
   },
   "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    "links": [
+      {
+        "header": "Buyers",
+        "items": [
+          {
+            "label": "Use your first kit",
+            "href": "/get-started/first-kit"
+          },
+          {
+            "label": "What Faber can see",
+            "href": "/connect/what-faber-sees"
+          },
+          {
+            "label": "Cancel a purchase",
+            "href": "/use/cancel-a-purchase"
+          }
+        ]
+      },
+      {
+        "header": "Creators",
+        "items": [
+          {
+            "label": "Sell on Faber",
+            "href": "/creators/overview"
+          },
+          {
+            "label": "Pricing and earnings",
+            "href": "/creators/pricing-and-earnings"
+          },
+          {
+            "label": "Payouts",
+            "href": "/creators/payouts"
+          }
+        ]
+      },
+      {
+        "header": "Faber",
+        "items": [
+          {
+            "label": "Find a kit",
+            "href": "https://faber-two-murex.vercel.app/search?category=sales-proposals"
+          },
+          {
+            "label": "Company and contact",
+            "href": "https://faber-two-murex.vercel.app/legal"
+          },
+          {
+            "label": "Privacy",
+            "href": "https://faber-two-murex.vercel.app/privacy"
+          }
+        ]
+      }
+    ]
   }
 }
