@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "maple",
   "name": "Faber",
-  "description": "How to buy, use and sell kits on Faber: expert know-how your AI assistant can use.",
+  "description": "Know-how for your AI, as kits: how to try, buy, use and sell them.",
   "colors": {
     "primary": "#A9501F",
     "light": "#F5A524",
@@ -18,7 +18,7 @@
     "library": "lucide"
   },
   "banner": {
-    "content": "Faber is in preview: demo listings, and no real payments yet."
+    "content": "Faber is in preview: demo listings, practice answers and no real payments yet."
   },
   "seo": {
     "metatags": {
@@ -41,6 +41,14 @@
             ]
           },
           {
+            "group": "Write with Faber",
+            "icon": "square-pen",
+            "pages": [
+              "work/real-papers",
+              "work/your-voice"
+            ]
+          },
+          {
             "group": "Connect your assistant",
             "icon": "plug",
             "pages": [
@@ -56,6 +64,7 @@
               "use/prices-and-vat",
               "use/updates-and-versions",
               "use/cancel-a-purchase",
+              "use/your-account",
               "use/troubleshooting"
             ]
           },
@@ -63,7 +72,8 @@
             "group": "Trust",
             "icon": "shield-check",
             "pages": [
-              "trust/how-kits-are-checked"
+              "trust/how-kits-are-checked",
+              "trust/benchmarks"
             ]
           }
         ]
@@ -76,13 +86,15 @@
             "group": "Get started",
             "pages": [
               "creators/overview",
-              "creators/write-a-kit"
+              "creators/write-a-kit",
+              "creators/papers-and-voice"
             ]
           },
           {
             "group": "Publish",
             "icon": "upload",
             "pages": [
+              "creators/your-page",
               "creators/review"
             ]
           },
@@ -103,12 +115,12 @@
       {
         "icon": "mail",
         "label": "Contact",
-        "href": "https://faber-two-murex.vercel.app/legal"
+        "href": "https://faber-app-rho.vercel.app/legal"
       },
       {
-        "icon": "house",
-        "label": "Go to Faber",
-        "href": "https://faber-two-murex.vercel.app"
+        "icon": "square-arrow-out-up-right",
+        "label": "Open the app",
+        "href": "https://faber-app-rho.vercel.app"
       }
     ]
   },
@@ -126,8 +138,12 @@
         "header": "Buyers",
         "items": [
           {
-            "label": "Use your first kit",
-            "href": "/get-started/first-kit"
+            "label": "Work in the Faber app",
+            "href": "/get-started/work-in-the-app"
+          },
+          {
+            "label": "Benchmarks",
+            "href": "/trust/benchmarks"
           },
           {
             "label": "What Faber can see",
@@ -160,16 +176,20 @@
         "header": "Faber",
         "items": [
           {
+            "label": "Faber",
+            "href": "https://faber-two-murex.vercel.app"
+          },
+          {
             "label": "Find a kit",
-            "href": "https://faber-two-murex.vercel.app/search?category=sales-proposals"
+            "href": "https://faber-app-rho.vercel.app/marketplace"
           },
           {
             "label": "Company and contact",
-            "href": "https://faber-two-murex.vercel.app/legal"
+            "href": "https://faber-app-rho.vercel.app/legal"
           },
           {
             "label": "Privacy",
-            "href": "https://faber-two-murex.vercel.app/privacy"
+            "href": "https://faber-app-rho.vercel.app/privacy"
           }
         ]
       }

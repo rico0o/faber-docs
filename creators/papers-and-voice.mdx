@@ -1,0 +1,36 @@
+---
+title: "Use papers or voice in your kit"
+description: "Two tools of Faber's own that any kit can use."
+---
+
+A kit can use two tools that an AI doesn't have by itself:
+
+| Tool | What your kit gets |
+| --- | --- |
+| `papers` | [Real papers](/work/real-papers) for every request, and a reference list that Faber makes |
+| `voice` | A text [the way its reader writes](/work/your-voice) |
+
+Faber asks nothing extra for them, from you or your buyers. They work in the Faber app, and in ChatGPT and Claude.
+
+## Switch it on
+
+Add one line to the header of your `SKILL.md`, and upload it:
+
+```yaml SKILL.md
+---
+name: literature-answers
+description: Answers a question from published research.
+metadata:
+  faber-uses: papers
+---
+```
+
+For both, write `faber-uses: papers voice`. Other programs read past this line, so your kit still works there.
+
+## Write for it
+
+- **Papers.** In the Faber app the papers come with the request, each with a mark such as [P7]. Tell the AI to use only those marks. In ChatGPT and Claude it calls `search_papers` first, and `check_references` for a list someone already has.
+- **Voice.** In the app the AI gets how someone writes along with the request. In ChatGPT and Claude it calls `my_voice` first, and `check_voice` on a draft.
+- **Without them.** Say what to do when the tools aren't there, for people who downloaded your kit.
+
+Your kit's page then says **Works with: real papers** or **your voice**.
