@@ -35,6 +35,7 @@
             "group": "Get started",
             "pages": [
               "index",
+              "get-started/work-in-the-app",
               "get-started/first-kit",
               "get-started/whats-in-a-kit"
             ]
