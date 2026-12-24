@@ -18,14 +18,21 @@ Your assistant asks Faber for a kit. Your work stays in ChatGPT or Claude.
   </Card>
   <Card title="Faber never receives" icon="eye-off">
     - Your messages, or the assistant's answers
-    - Your documents and files
+    - Your documents and files, unless a kit's tool needs them: [see below](#some-kits-send-more)
     - Anything from your ChatGPT or Claude account, or your other connectors
   </Card>
 </CardGroup>
 
 <Note>
-  Your assistant writes the search words itself, based on your request. They're the only part of the exchange that can reflect what you typed.
+  Your assistant writes the search words itself, based on your request. With most kits, they're the only part of the exchange that can reflect what you typed.
 </Note>
+
+## Some kits send more
+
+A kit can use a tool of Faber's own, and says so on its page. When your assistant calls that tool, Faber also receives what it needs:
+
+- **[Real papers](/work/real-papers):** the question and the words to search with, or the reference list you want checked. The search words and titles go on to open databases, without a word about you.
+- **[Your voice](/work/your-voice):** the text you want compared with how you write. Faber counts, answers and forgets it.
 
 ## What Faber keeps
 
@@ -43,5 +50,6 @@ It ends when you disconnect the app or change your password. A kit also stops wo
 
 - Sign-in uses OAuth. Your Faber password never goes to ChatGPT or Claude.
 - Only text files are sent. Scripts in a kit are neither sent nor run.
+- For a text in your voice, your assistant also gets the pieces you wrote under **Your voice**. Only when it asks for them.
 - Only versions that were scanned and reviewed by hand are served.
 - ChatGPT and Claude handle your conversation under their own terms.
