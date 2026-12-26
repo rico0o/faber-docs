@@ -1,0 +1,63 @@
+---
+title: "Did an AI write this?"
+description: "Texts from Faber are marked as written by an AI, and anyone can check a file."
+---
+
+In the Faber app an AI writes the texts. European law asks that software can recognise such texts, and that whoever gets one can check it. You don't see the marks when you read.
+
+## Check a Word file
+
+<Steps>
+  <Step title="Open the page">
+    Go to [Did an AI write this?](https://faber-app-rho.vercel.app/check). You don't need an account.
+  </Step>
+  <Step title="Drop the file">
+    It's read in your own browser, and stays with you. Faber only gets the mark in it, and a fingerprint of the words that nobody can turn back into text. It keeps neither.
+  </Step>
+  <Step title="Read the answer">
+    You see whether an AI wrote the text or a part of it, on which day the file was downloaded, and whether the words were changed since.
+  </Step>
+</Steps>
+
+The mark doesn't say who made the text, with which kit, or what they asked. It doesn't say whether the text is right either.
+
+<Note>
+  When a file has no mark, that proves nothing. The words may have been copied out of Faber, or the file was turned into another kind.
+</Note>
+
+## When you only have the words
+
+The AI in Faber is Claude, made by Anthropic. Claude leaves a pattern in the words it chooses, and it stays when someone copies them. Regulators, media, researchers and schools can ask Anthropic for access to its detector: see [How Claude marks AI-generated content](https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content).
+
+## When you make texts with Faber
+
+- You don't have to do anything. Change the text as you like, and leave the mark in.
+- When a client, a school or a journal asks whether you used an AI, say yes. They can check it.
+- Do you publish something to inform people about a public matter? Then say that an AI wrote it, unless a person read it first and answers for it. The law asks that of whoever publishes it.
+
+What you make with a kit in ChatGPT or Claude doesn't pass through Faber. Their makers mark it in their own way.
+
+## How to read the mark yourself
+
+For developers. A `.docx` file is a zip, and the mark is in two parts of it.
+
+| Part | What it holds |
+| --- | --- |
+| `docProps/custom.xml` | The property `DigitalSourceType` with the value `http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia`, the IPTC term for "made by an AI" |
+| `customXml/item*.xml` with the namespace `urn:faber:ai-mark:1` | A signed statement: a JWS, signed with Ed25519 (`alg` is `EdDSA`, `typ` is `faber-ai-mark+jwt`) |
+
+The public key is at `GET /v1/attestations/keys` of Faber's API, under the `kid` that the statement names. It says:
+
+| Claim | Meaning |
+| --- | --- |
+| `iss`, `iat` | The app the file comes from, and when it was downloaded |
+| `digitalSourceType` | The IPTC term above |
+| `wordsMarkedBy` | Whose pattern is in the words, for instance `["Anthropic"]` |
+| `words` | A SHA-256 of the words, in base64url |
+| `practice` | `true` on a preview without an AI. Such a text has no `digitalSourceType` |
+
+<Accordion title="How the fingerprint of the words is made">
+  Take the text of every `w:t` in `word/document.xml`, in order, and a `-` for every `w:noBreakHyphen`. Join them. Normalise to Unicode NFC, take out all white space and soft hyphens (U+00AD), and write U+2010 and U+2011 as `-`. Hash the result as UTF-8.
+</Accordion>
+
+Or let Faber check it: `POST /v1/ai-marks/check` with `{ "mark": "…", "words": "…" }`. It answers `from`, `madeAt`, `same`, `practice` and `wordsMarkedBy`, or `"from": null` when the mark isn't Faber's.

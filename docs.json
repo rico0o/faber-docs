@@ -75,6 +75,7 @@
             "icon": "shield-check",
             "pages": [
               "trust/how-kits-are-checked",
+              "trust/ai-marks",
               "trust/benchmarks"
             ]
           }
