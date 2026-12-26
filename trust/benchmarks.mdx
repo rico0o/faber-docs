@@ -1,9 +1,9 @@
 ---
 title: "Benchmarks"
-description: "How Faber tests a kit, and how to read the result."
+description: "How Faber tests a kit on six AIs, and how to read the result."
 ---
 
-A benchmark answers one question: **is the work better with this kit than from the same AI without it?**
+A benchmark answers two questions: **is the work better with this kit than from the same AI without it?** And **which AI does it work well with?**
 
 <Note>
   Faber is in preview, and no kit has taken the real test yet. The figures you see now are examples, and each one says so.
@@ -12,9 +12,9 @@ A benchmark answers one question: **is the work better with this kit than from t
 ## How a test works
 
 1. **30 requests for one kind of work,** the way people really ask, with their notes, limits and gaps. They rest on research, such as real tenders and how buyers score them.
-2. **The same AI answers each one twice,** once with the kit and once without.
-3. **A stronger AI compares the two.** It doesn't know that a kit exists. It reads each pair twice, in both orders, and a kit only wins when it wins both times.
-4. **It also checks each answer on its own:** which points are in it, and which facts were made up.
+2. **Six AIs answer each one twice,** once with the kit and once without: Claude Haiku, Claude Sonnet, GPT, Gemini, Mistral and GLM.
+3. **Three other AIs compare the two answers.** They come from makers whose own AIs aren't in the test, and they don't know that a kit exists. Each reads every pair twice, in both orders. An answer wins when at least two of the three chose it both times.
+4. **They also check each answer on its own:** which points are in it, and which facts were made up. They have to quote the words, and a program checks that those are really there.
 
 There are six tests today: answering a tender question, listing what a tender asks, deciding whether to bid, planning a lesson, writing questions and quizzes, and designing a course.
 
@@ -29,15 +29,29 @@ There are six tests today: answering a tender question, listing what a tender as
 
 On [all benchmarks](https://faber-app-rho.vercel.app/benchmarks) you compare kits for the same work, on more than one AI. Point at any bar or dot for the figures behind it.
 
+## Which AI to use with a kit
+
+At the bottom of a kit's page, open **How it does on each AI**. For each AI you see:
+
+- the share of the points a good answer needs, with the kit and without it;
+- how often the answer was better with the kit, and whether that's clear;
+- what one answer cost in the test.
+
+One AI is named as the best only when it did clearly better than all the others on the same requests. Otherwise you read which ones share the lead, and which of them costs the least.
+
+You see the same scores where you choose an AI for the kit. AIs that Faber didn't test it on stand under **Not tested with this kit**. They work too, but nobody knows how well.
+
+Under the results you may read which AI the maker tried the kit with. That's their own word, and Faber didn't check it.
+
 ## What keeps it honest
 
-- **Every result is shown, a bad one too.** A paid kit that doesn't clearly win isn't sold, and its page says why. People who have it keep it.
+- **Every result is shown, a bad one too.** The results on all AIs appear together. A paid kit that doesn't clearly win on Claude Sonnet, the AI that bought kits run on in Faber, isn't sold, and its page says why. People who have it keep it.
 - **A version is tested once.** Nobody can try again until the number looks better.
 - **20 of the 30 requests stay secret,** so a kit can't be written to the test. The other ten you can read in full, with both answers.
 - **Faber's own kits take the same test.** Faber wrote the test too, and their pages say so.
 
 ## What it can't tell you
 
-A test is about 30 invented requests, not about your work. So [compare a kit on your own work](/get-started/work-in-the-app#is-the-kit-better-than-the-ai-on-its-own) before you buy it.
+A test is about 30 invented requests, not about your work. And it asks each AI directly: an app like ChatGPT gives its AI instructions of its own, so the result there can be different. So [compare a kit on your own work](/get-started/work-in-the-app#is-the-kit-better-than-the-ai-on-its-own) before you buy it.
 
 A kit without a test says so on its page.
