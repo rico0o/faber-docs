@@ -105,6 +105,7 @@
             "group": "Get paid",
             "icon": "wallet",
             "pages": [
+              "creators/your-numbers",
               "creators/pricing-and-earnings",
               "creators/payouts"
             ]
