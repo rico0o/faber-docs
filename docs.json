@@ -8,6 +8,9 @@
     "light": "#F5A524",
     "dark": "#A9501F"
   },
+  "appearance": {
+    "default": "light"
+  },
   "favicon": "/favicon.svg",
   "logo": {
     "light": "/logo/light.svg",
